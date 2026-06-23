@@ -1,0 +1,20 @@
+{
+  "invoice_number": "AS-006",
+  "invoice_date": "01-06-2025",
+  "due_date": null,
+  "billed_by": "Arjun Sharma - Independent Consultant",
+  "billed_to": "DataBridge Analytics",
+  "line_items": [
+    {
+      "item": "Data Analysis & Dashboard (May 2025)",
+      "amount": "35000"
+    }
+  ],
+  "subtotal": "35000",
+  "discount": null,
+  "tax_or_gst": null,
+  "total_amount": "35000",
+  "currency": "INR",
+  "payment_method": "UPI - arjun@upi",
+  "notes": "Payment due on receipt."
+}

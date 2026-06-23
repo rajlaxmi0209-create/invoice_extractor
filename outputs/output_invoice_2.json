@@ -1,0 +1,28 @@
+{
+  "invoice_number": "NS-2025-112",
+  "invoice_date": "10-05-2025",
+  "due_date": "25-05-2025",
+  "billed_by": "Nova Supplies Pvt. Ltd.",
+  "billed_to": "Riya Mehta Enterprises",
+  "line_items": [
+    {
+      "item": "Office Chair (x5)",
+      "amount": "25000"
+    },
+    {
+      "item": "Standing Desk (x2)",
+      "amount": "18000"
+    },
+    {
+      "item": "Laptop Stand (x10)",
+      "amount": "7000"
+    }
+  ],
+  "subtotal": "50000",
+  "discount": "5000",
+  "tax_or_gst": null,
+  "total_amount": "45000",
+  "currency": "INR",
+  "payment_method": "Cheque / Bank Transfer",
+  "notes": "Goods once sold will not be taken back."
+}

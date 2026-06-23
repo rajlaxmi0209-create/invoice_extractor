@@ -1,0 +1,24 @@
+{
+  "invoice_number": "INV-2025-0047",
+  "invoice_date": "03-06-2025",
+  "due_date": "17-06-2025",
+  "billed_by": "Velora Software Agency",
+  "billed_to": "Mr. Alok Agrawal",
+  "line_items": [
+    {
+      "item": "Billing Management App Development",
+      "amount": "130000"
+    },
+    {
+      "item": "UI/UX Design Services",
+      "amount": "20000"
+    }
+  ],
+  "subtotal": "150000",
+  "discount": null,
+  "tax_or_gst": "27000",
+  "total_amount": "177000",
+  "currency": "INR",
+  "payment_method": "NEFT / RTGS / UPI",
+  "notes": "Please share transaction reference after payment."
+}

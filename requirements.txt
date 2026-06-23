@@ -1,0 +1,4 @@
+pdfplumber
+ollama
+python-dotenv
+fpdf2
